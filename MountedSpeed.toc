@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: |cffffd100MountedSpeed|r
+## Notes: Gold-trimmed movement speed display
+## Author: Rebel Addons
+## Version: 1.0
+MountedSpeed.lua
