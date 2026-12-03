@@ -21,5 +21,4 @@ A simple movement speed addon for WoW 3.3.5a.
 
 *(You can also type `/mountedspeed` instead of `/ms`.)*
 
-## Author
-Rebel Addons
+
